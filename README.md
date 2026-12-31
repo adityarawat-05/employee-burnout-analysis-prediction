@@ -7,8 +7,8 @@ Employee Wellness Intelligence is an interactive machine-learning project that a
 ## Repository
 
 - Repository name: `employee-burnout-analysis-prediction`
-- GitHub URL: `[ADD GITHUB URL]`
-- Student name: `[ADD STUDENT NAME]`
+- GitHub URL: `https://github.com/adityarawat-05/employee-burnout-analysis-prediction`
+- Student name: `Aditya Rawat`
 
 ## Problem Statement
 
