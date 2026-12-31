@@ -228,6 +228,3 @@ The model should support voluntary wellness conversations and aggregate planning
 - Add protected-data governance and access controls.
 - Collect more recent and longitudinal workplace data.
 
-## Presentation
-
-TIRTC presentation content and slide placeholders are prepared after the project phases are complete. Replace `[ADD STUDENT NAME]`, `[ADD GITHUB URL]`, certificate details, demo link, and approved screenshots before submission.
