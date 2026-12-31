@@ -1,0 +1,14 @@
+Feature,Importance
+numerical__Mental Fatigue Score,0.87417617712503
+numerical__Resource Allocation,0.10926937293962609
+numerical__Designation,0.011069087052892874
+categorical__WFH Setup Available_No,0.001620398836516682
+categorical__WFH Setup Available_Yes,0.0012552977170629653
+numerical__Tenure Days,0.0010224194442013449
+numerical__Tenure Years,0.0010056324475363164
+categorical__Gender_Female,0.00019035663001792217
+categorical__Gender_Male,0.0001857064515444603
+categorical__Company Type_Service,8.64724578632911e-05
+categorical__Company Type_Product,6.973180010104725e-05
+numerical__Joining Month,4.93470976068444e-05
+numerical__Joining Year,0.0
